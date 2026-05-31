@@ -31,14 +31,6 @@ PRODIGY_WD_01/
 ├── script.js      # JavaScript for interactivity
 └── README.md      # Project documentation
 
-🚀 How to Run
-
-Clone the repository:
-
-bash   git clone https://github.com/yourusername/PRODIGY_WD_01.git
-
-Open index.html in your browser — that's it!
-
 
 📸 Preview
 
