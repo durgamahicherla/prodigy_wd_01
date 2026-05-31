@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PRODIGY_WD_01 — Responsive Landing Page</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <a href="#home" class="logo">pro<span>digy</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="closeMobile()">Home</a>
+    <a href="#about" onclick="closeMobile()">About</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#contact" onclick="closeMobile()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-glow"></div>
+    <div class="badge">✦ Web Development Internship — Prodigy InfoTech</div>
+    <h1 class="hero-title">Build things<br>that <span class="grad">matter.</span></h1>
+    <p class="hero-sub">A modern, responsive landing page with an interactive navigation experience — crafted with HTML, CSS & JavaScript.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-primary">Explore Services</a>
+      <a href="#contact" class="btn-outline">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <span class="section-label">About</span>
+    <h2 class="section-title">Who we are</h2>
+    <div class="about-grid">
+      <p class="about-text">
+        We are a passionate team of developers and designers focused on crafting beautiful, functional, and accessible digital experiences. Our work spans from elegant interfaces to robust full-stack solutions — always with the user in mind.<br><br>
+        Every pixel is intentional. Every interaction is thoughtful. We believe great products are born at the intersection of design and engineering.
+      </p>
+      <div class="stats">
+        <div class="stat-card"><div class="stat-num">50+</div><div class="stat-label">Projects Done</div></div>
+        <div class="stat-card"><div class="stat-num">30+</div><div class="stat-label">Happy Clients</div></div>
+        <div class="stat-card"><div class="stat-num">3+</div><div class="stat-label">Years Experience</div></div>
+        <div class="stat-card"><div class="stat-num">100%</div><div class="stat-label">Dedication</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <span class="section-label">What we do</span>
+    <h2 class="section-title">Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">🎨</div>
+        <div class="service-title">UI / UX Design</div>
+        <p class="service-desc">Designing interfaces that are intuitive, beautiful, and conversion-focused.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💻</div>
+        <div class="service-title">Web Development</div>
+        <p class="service-desc">Building fast, responsive, and scalable websites using modern technologies.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">📱</div>
+        <div class="service-title">Mobile-First</div>
+        <p class="service-desc">Every layout optimized for all screen sizes — mobile, tablet, and desktop.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🚀</div>
+        <div class="service-title">Performance</div>
+        <p class="service-desc">Optimized load times, clean code, and smooth animations for the best experience.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <span class="section-label">Contact</span>
+    <h2 class="section-title">Let's work together</h2>
+    <form class="contact-form" onsubmit="handleSubmit(event)">
+      <input type="text" placeholder="Your Name" required />
+      <input type="email" placeholder="Your Email" required />
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>Built with ♥ for Prodigy InfoTech Internship &nbsp;·&nbsp; Task WD-01</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
